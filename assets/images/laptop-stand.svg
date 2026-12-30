@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#e9e4ff"/><stop offset="1" stop-color="#d9f5f1"/></linearGradient></defs>
+<rect width="900" height="650" fill="url(#g)"/>
+<rect x="115" y="125" width="670" height="390" rx="34" fill="#16142b" opacity=".94"/>
+<circle cx="450" cy="300" r="125" fill="#2b2750"/>
+<rect x="315" y="240" width="270" height="120" rx="22" fill="#6c63ff"/>
+<text x="450" y="310" text-anchor="middle" font-family="Arial" font-size="34" fill="white">Aluminium Laptop Stand</text>
+<text x="450" y="590" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#17152d">WEBSITE ASCEND</text>
+<text x="450" y="625" text-anchor="middle" font-family="Arial" font-size="17" fill="#4d4968">DEMO PRODUCT IMAGE • REPLACE WITH YOUR LICENSED IMAGE</text>
+<text x="450" y="190" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#ffffff" opacity=".14" transform="rotate(-18 450 190)">WEBSITE ASCEND • WEBSITE ASCEND</text>
+</svg>
